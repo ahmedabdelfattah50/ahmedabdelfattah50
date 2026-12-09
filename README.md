@@ -11,7 +11,7 @@ Results-driven Back-End Developer with extensive experience designing and delive
 
 ### 💡 My Skills
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,nodejs,express,nestjs,python,ts,js,php,laravel,cpp,html,css,mongodb,postgres,mysql,docker,elasticsearch,redis,Swagger,microservices)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,spring,nodejs,express,nestjs,python,ts,js,php,laravel,cpp,html,css,mongodb,postgres,mysql,docker,elasticsearch,redis,swagger)](https://skillicons.dev)
 
 ### 🌐 Connect With Me
 
