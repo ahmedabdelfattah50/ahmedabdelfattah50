@@ -7,7 +7,7 @@
 
 ### 🚀 About Me
 
-Results-driven Back-End Developer with extensive experience designing and delivering scalable, highperformance applications using Python, Node.js, Express.js, Nest.js, MongoDB, PostgreSQL, PHP, and Laravel. Talent in building clean, maintainable, and secure server-side architectures that power seamless user experiences. Proven ability to collaborate effectively in agile teams, deliver robust solutions on time, and continuously improve system performance and code quality.
+Results-driven Back-End Developer with extensive experience designing and delivering scalable, highperformance applications using Java, Spring, Node.js, Express.js, Nest.js, Python, MongoDB, PostgreSQL, PHP, and Laravel. Talent in building clean, maintainable, and secure server-side architectures that power seamless user experiences. Proven ability to collaborate effectively in agile teams, deliver robust solutions on time, and continuously improve system performance and code quality.
 
 ### 💡 My Skills
 
